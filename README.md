@@ -15,8 +15,6 @@ Working:
 - display
 - keyboard input
 
-Still in progress:
-- keyboard input for trig functions, ±, √
 
 ## How to Run
 Built with Processing.
@@ -35,6 +33,3 @@ class - Button.pde
 
 ## Testing
 Peer review results: decimal doesn't update display (now fixed)
-
-## Next Step
-Link trig functions, ±, and √ to keyboard
