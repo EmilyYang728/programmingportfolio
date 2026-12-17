@@ -1,7 +1,8 @@
 ## Dancing Man
 
 <img width="901" height="500" alt="Screenshot 2026-12-15 at 8 00 35 AM" src="https://github.com/user-attachments/assets/58dbcdcb-aafb-43ba-ae7d-c7322a6f012d" />
-[Link to project repository](git@github.com:EmilyYang728/GroupProject.git)
+
+[Link to Source Code](https://github.com/EmilyYang728/GroupProject.git)
 
 ### Hangman spinoff:
 1. Randomly generate a word
@@ -15,10 +16,10 @@ Anyone looking for an easy game to play.
 1. Input: keyboard
 2. Output: letters appearing in hangman; adding a dancing man
 
-## Set Up
+### Set Up
 
 Add word_bank, startScreen, winScreen, and loseScreen by going to "sketch" and then "add file" in Processing before running the game, or dragging and dropping into the code.
 
-## Still Working On:
+### Still Working On:
 
 Adding a new dancing man for each wrong guess.
