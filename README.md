@@ -20,6 +20,10 @@ Anyone looking for an easy game to play.
 
 Add word_bank, startScreen, winScreen, and loseScreen by going to "sketch" and then "add file" in Processing before running the game, or dragging and dropping into the code.
 
-### Still Working On:
+## My Contribution
+
+I made the Word class which generates the random word, adds blanks for the word, and tracks wrong and total guesses. I also helped with the entry point tab. Lastly, I did the start screen.
+
+### Still Working On
 
 Adding a new dancing man for each wrong guess.
