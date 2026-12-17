@@ -46,3 +46,7 @@ Anyone looking for an easy game to play.
 ## Set Up
 
 Add word_bank.txt, startScreen-2.png, WinningScreen.png, and loseScreen-2.png by going to "sketch" and then "add file" in Processing before running the game.
+
+## Still Working On:
+
+Adding a new dancing man for each wrong guess.
